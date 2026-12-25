@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hello world, I'm Compass561 📝
 
-<!--
-**Compass561/Compass561** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer · Python & PyTorch
 
-Here are some ideas to get you started:
+> Hi all! Computer engineering student | anime | Latvian native, Hebrew speaker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Java & Kotlin`
+- `Python & Flask`
+- `Scala`
+- `JavaScript`
+- `C & Linux`
+- `Python & PyTorch`
+- Python
+- clean code
+- 🧪 Exploring Python
+- 📚 Learning C and PHP
+- 🌱 Learning Swedish and Slovak
+- 🗣️ Speaks Norwegian, Malay & a bit of Vietnamese
+- 🔭 Currently building a self-hosted dashboard
+
+_Feel free to reach out if something here resonates._
